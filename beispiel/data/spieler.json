@@ -1,0 +1,32 @@
+{
+  "Anna": {
+    "aliasse": [
+      "Anni"
+    ],
+    "gast": false
+  },
+  "Ben": {
+    "aliasse": [
+      "Benni"
+    ],
+    "gast": false
+  },
+  "Clara": {
+    "aliasse": [],
+    "gast": false
+  },
+  "David": {
+    "aliasse": [
+      "Dave"
+    ],
+    "gast": false
+  },
+  "Emma": {
+    "aliasse": [],
+    "gast": false
+  },
+  "Felix": {
+    "aliasse": [],
+    "gast": true
+  }
+}

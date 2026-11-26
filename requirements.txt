@@ -1,0 +1,10 @@
+# Laufzeit
+fastapi>=0.142
+uvicorn>=0.54
+pillow>=12.3
+# Modell-Backends (je nach --backend nur eines nötig)
+ollama>=0.6.3
+openai>=3.37
+anthropic>=1.11
+# nur für icons_erzeugen.py
+websocket-client>=1.9

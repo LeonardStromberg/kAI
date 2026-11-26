@@ -1,0 +1,261 @@
+{
+ "datum": "2026-08-28",
+ "notiz": "Erster Abend der Beispieldaten.",
+ "spieler": [
+  {
+   "name": "Anni",
+   "volle": [
+    6,
+    7,
+    0,
+    7,
+    6,
+    8,
+    7,
+    6,
+    5,
+    3,
+    6,
+    4
+   ],
+   "abraeumen": [
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     8
+    ]
+   ],
+   "dortmunder_bild": [
+    7,
+    8,
+    3,
+    3,
+    3,
+    5,
+    6,
+    4,
+    5,
+    2
+   ],
+   "zettel": {
+    "volle": 62,
+    "abraeumen": 26,
+    "holz": 88,
+    "dortmunder_bild": 228,
+    "gesamt": 316,
+    "platz": 1
+   }
+  },
+  {
+   "name": "Ben",
+   "volle": [
+    6,
+    5,
+    8,
+    0,
+    2,
+    6,
+    4,
+    7,
+    5,
+    6,
+    6,
+    5
+   ],
+   "abraeumen": [
+    [
+     2,
+     9
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "dortmunder_bild": [
+    5,
+    5,
+    3,
+    4,
+    2,
+    3,
+    4,
+    4,
+    2,
+    1
+   ],
+   "zettel": {
+    "volle": 58,
+    "abraeumen": 23,
+    "holz": 81,
+    "dortmunder_bild": 156,
+    "gesamt": 237,
+    "platz": 4
+   }
+  },
+  {
+   "name": "Clara",
+   "volle": [
+    5,
+    6,
+    4,
+    6,
+    5,
+    5,
+    6,
+    4,
+    0,
+    6,
+    5,
+    8
+   ],
+   "abraeumen": [
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "dortmunder_bild": [
+    8,
+    5,
+    2,
+    1,
+    3,
+    5,
+    2,
+    3,
+    4,
+    1
+   ],
+   "zettel": {
+    "volle": 56,
+    "abraeumen": 26,
+    "holz": 82,
+    "dortmunder_bild": 157,
+    "gesamt": 239,
+    "platz": 2
+   }
+  },
+  {
+   "name": "David",
+   "volle": [
+    7,
+    5,
+    7,
+    0,
+    5,
+    9,
+    4,
+    0,
+    0,
+    4,
+    7,
+    7
+   ],
+   "abraeumen": [
+    [
+     4,
+     9
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "dortmunder_bild": [
+    5,
+    5,
+    2,
+    3,
+    4,
+    5,
+    2,
+    4,
+    2,
+    1
+   ],
+   "zettel": {
+    "volle": 55,
+    "abraeumen": 27,
+    "holz": 82,
+    "dortmunder_bild": 157,
+    "gesamt": 239,
+    "platz": 3
+   }
+  },
+  {
+   "name": "Emma",
+   "volle": [
+    7,
+    6,
+    5,
+    6,
+    5,
+    6,
+    7,
+    7,
+    6,
+    7,
+    6,
+    4
+   ],
+   "abraeumen": [
+    [
+     2,
+     9
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "dortmunder_bild": [
+    4,
+    7,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1
+   ],
+   "zettel": {
+    "volle": 63,
+    "abraeumen": 20,
+    "holz": 83,
+    "dortmunder_bild": 138,
+    "gesamt": 221,
+    "platz": 5
+   }
+  }
+ ]
+}

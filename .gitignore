@@ -1,0 +1,24 @@
+# Umgebung und Laufzeitdateien
+.venv/
+__pycache__/
+kegel.db
+fragen.log
+web_app.log
+log_auswertung.md
+test_llm_*.md
+FEHLENDE_ABENDE.md
+
+# Schlüssel und Zugangsdaten
+.webtoken
+.mistralkey
+.mistralkey.txt
+*.ts.net.crt
+*.ts.net.key
+
+# Vereinsdaten: echte Zettel, Namen, Fotos, Chat-Export bleiben lokal
+/data/
+/fotos/
+/doku/
+WhatsApp-Chat*.txt
+/*_logo.jpeg
+/*_logo.svg

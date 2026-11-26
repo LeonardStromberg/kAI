@@ -1,0 +1,14 @@
+[
+  {
+    "datum": "2026-06-26",
+    "status": "gespielt_ohne_zettel",
+    "grund": "Gekegelt, aber der Zettel ist verschwunden.",
+    "quelle": "Erinnerung"
+  },
+  {
+    "datum": "2026-07-24",
+    "status": "abgesagt",
+    "grund": "Sommerpause, zu viele im Urlaub.",
+    "quelle": "Gruppenchat"
+  }
+]

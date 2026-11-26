@@ -1,0 +1,262 @@
+{
+ "datum": "2026-09-25",
+ "notiz": "Felix ist als Gast dabei.",
+ "spieler": [
+  {
+   "name": "Anna",
+   "volle": [
+    0,
+    6,
+    7,
+    5,
+    4,
+    0,
+    4,
+    6,
+    5,
+    5,
+    6,
+    4
+   ],
+   "abraeumen": [
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     2,
+     8
+    ]
+   ],
+   "dortmunder_bild": [
+    8,
+    7,
+    2,
+    4,
+    0,
+    3,
+    5,
+    5,
+    5,
+    1
+   ],
+   "zettel": {
+    "volle": 52,
+    "abraeumen": 24,
+    "holz": 76,
+    "dortmunder_bild": 192,
+    "gesamt": 268,
+    "platz": 2
+   }
+  },
+  {
+   "name": "Ben",
+   "volle": [
+    4,
+    6,
+    0,
+    6,
+    0,
+    8,
+    6,
+    6,
+    6,
+    7,
+    6,
+    4
+   ],
+   "abraeumen": [
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "dortmunder_bild": [
+    6,
+    7,
+    1,
+    3,
+    0,
+    3,
+    4,
+    4,
+    4,
+    1
+   ],
+   "zettel": {
+    "volle": 59,
+    "abraeumen": 22,
+    "holz": 81,
+    "dortmunder_bild": 159,
+    "gesamt": 240,
+    "platz": 3
+   }
+  },
+  {
+   "name": "Clara",
+   "volle": [
+    0,
+    4,
+    0,
+    8,
+    4,
+    7,
+    5,
+    5,
+    7,
+    4,
+    6,
+    5
+   ],
+   "abraeumen": [
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "dortmunder_bild": [
+    4,
+    3,
+    1,
+    1,
+    3,
+    5,
+    2,
+    3,
+    4,
+    1
+   ],
+   "zettel": {
+    "volle": 55,
+    "abraeumen": 23,
+    "holz": 78,
+    "dortmunder_bild": 146,
+    "gesamt": 224,
+    "platz": 4
+   }
+  },
+  {
+   "name": "David",
+   "volle": [
+    6,
+    7,
+    5,
+    8,
+    7,
+    6,
+    6,
+    0,
+    6,
+    6,
+    5,
+    5
+   ],
+   "abraeumen": [
+    [
+     2,
+     10
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "dortmunder_bild": [
+    3,
+    8,
+    3,
+    5,
+    4,
+    2,
+    4,
+    4,
+    3,
+    2
+   ],
+   "zettel": {
+    "volle": 62,
+    "abraeumen": 25,
+    "holz": 87,
+    "dortmunder_bild": 187,
+    "gesamt": 274,
+    "platz": 1
+   },
+   "bemerkung": "Kranz (10) im Abräumen in 2 Würfen."
+  },
+  {
+   "name": "Felix",
+   "volle": [
+    2,
+    5,
+    6,
+    6,
+    6,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+   ],
+   "abraeumen": [
+    [
+     4,
+     7
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     3,
+     6
+    ]
+   ],
+   "dortmunder_bild": [
+    5,
+    7,
+    0,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "zettel": {
+    "volle": 50,
+    "abraeumen": 22,
+    "holz": 72,
+    "dortmunder_bild": 149,
+    "gesamt": 221,
+    "platz": 5
+   }
+  }
+ ]
+}

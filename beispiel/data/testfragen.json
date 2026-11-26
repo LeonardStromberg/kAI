@@ -1,0 +1,140 @@
+{
+ "nutzer": "Anna",
+ "fragen": [
+  {
+   "frage": "Wer hat am häufigsten gewonnen?",
+   "erwartet": [
+    [
+     "David"
+    ],
+    [
+     "2",
+     "zwei"
+    ]
+   ]
+  },
+  {
+   "frage": "Was ist der Highscore und wer hat ihn geworfen?",
+   "erwartet": [
+    [
+     "Anna"
+    ],
+    [
+     "316"
+    ],
+    [
+     "28.08.2026",
+     "2026-08-28"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie viele Kegelabende gibt es in der Datenbank?",
+   "erwartet": [
+    [
+     "3",
+     "drei"
+    ]
+   ]
+  },
+  {
+   "frage": "Wer hat den letzten Kegelabend gewonnen und mit wie vielen Punkten?",
+   "erwartet": [
+    [
+     "David"
+    ],
+    [
+     "291"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie oft war Anni dabei?",
+   "erwartet": [
+    [
+     "3",
+     "drei"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie oft habe ich gewonnen?",
+   "erwartet": [
+    [
+     "1",
+     "ein"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie viele Punkte hatte Clara am 23.10.2026?",
+   "erwartet": [
+    [
+     "195"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie viele Gastkegler gibt es?",
+   "erwartet": [
+    [
+     "1",
+     "ein"
+    ]
+   ]
+  },
+  {
+   "frage": "Warum gab es im Juli 2026 kein Kegeln?",
+   "erwartet": [
+    [
+     "Sommerpause",
+     "Urlaub"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie heißt unser Verein?",
+   "erwartet": [
+    [
+     "Beispiel Neune"
+    ]
+   ]
+  },
+  {
+   "frage": "Wie sieht das dritte Bild beim Dortmunder Bild aus?",
+   "erwartet": [
+    [
+     "Hinterholz"
+    ],
+    [
+     "König"
+    ],
+    [
+     "Vorderholz"
+    ]
+   ]
+  },
+  {
+   "frage": "Was ist ein Kranz und wie viele Punkte gibt er?",
+   "erwartet": [
+    [
+     "König"
+    ],
+    [
+     "10"
+    ],
+    [
+     "12"
+    ]
+   ]
+  },
+  {
+   "frage": "Welches Datum haben wir heute?",
+   "erwartet": [
+    [
+     "{HEUTE}"
+    ]
+   ]
+  }
+ ]
+}
